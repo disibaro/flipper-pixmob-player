@@ -1,0 +1,17 @@
+App(
+    appid="pixmob_midi_player",
+    name="Pixmob MIDI Player",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="pixmob_player_app",
+    stack_size=4 * 1024,
+    requires=[
+        "gui",
+        "dialogs",
+        "storage",
+    ],
+    fap_category="Sub-GHz",
+    fap_icon="icon.png",
+    fap_author="pixmob-midi",
+    fap_version="1.0",
+    fap_description="Plays a MIDI file on the buzzer and mirrors the notes as colours on a PixMob Wave2 device.",
+)
